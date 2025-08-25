@@ -18,3 +18,5 @@ Jupyter Notebook
 
 📎 Links Shopping-Trend-Analysis-Notebook
 [Shopping Trends Analysis.ipynb](https://github.com/user-attachments/files/21964270/Shopping.Trends.Analysis.ipynb)
+
+💡 If you like this project, don’t forget to ⭐ the repo!
